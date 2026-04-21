@@ -1,0 +1,53 @@
+body {
+    margin: 50px;
+    font-family: Arial, sans-serif;
+    background-color: rgb(221, 189, 71);
+}
+
+/* Encabezado y Navegación */
+header {
+    background-color:#b86a04;
+    color:black;
+    width: 960px;
+    height: 200px;
+}
+
+nav ul {
+    display: flex; /* Alineación horizontal */
+    justify-content: center;
+    list-style: none;
+     display: block;
+}
+
+/* Contenido Principal */
+main {
+    width: 80%;
+    margin: 20px auto;
+}
+
+section {
+    padding: 20px;
+    border-bottom: 1px solid #1f1bee;
+}
+
+/* Artículo independiente */
+article {
+    background-color: #d4850e;
+    padding: 15px;
+    margin-bottom: 10px;
+    image-rendering: auto;
+}
+
+/* Barra lateral */
+aside {
+    background-color: #f5900b;
+    padding: 10px;
+}
+
+/* Pie de página */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color:#d4850e 
+    color
+}
